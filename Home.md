@@ -1,3 +1,5 @@
+<img src="https://github.com/JoeyHammoth/SleepyBell/blob/main/Images/wiki_img.png" alt="logo" width="250">
+
 # What is SleepyBell?
 
 SleepyBell is a modern, feature-rich alarm clock and sleep tracking application designed for iOS devices. Built using SwiftUI and native iOS frameworks, SleepyBell not only allows users to set and manage multiple alarms but also collects, aggregates, and visualizes sleep data. Its sleek, intuitive interface and robust functionality make it a powerful tool for anyone looking to improve their sleep habits and wake up on time.
